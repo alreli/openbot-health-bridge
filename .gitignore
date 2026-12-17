@@ -1,0 +1,22 @@
+# Runtime and secrets
+__pycache__/
+*.pyc
+data/
+logs/
+secrets/
+*.token
+.env
+
+# Build artifacts
+dist/
+*.apk
+*.idsig
+*.aab
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+*.p12
